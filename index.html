@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10th Grade Portfolio</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 40px 20px;
+      color: #333;
+    }
+
+    /* Cards Layout Container */
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Individual Project Card */
+    .project-card {
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      width: 100%;
+      max-width: 350px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+
+    /* Padding for Card Content */
+    .project-card h2, 
+    .project-card p, 
+    .project-card ul, 
+    .project-card .card-tag,
+    .project-card .play-link {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    .project-card h2 {
+      margin: 12px 0 4px 0;
+      font-size: 22px;
+    }
+
+    /* Accent Bars */
+    .accent-bar { 
+      height: 4px; 
+      width: 100%; 
+    }
+    .bar-amber  { background: #EF9F27; }
+    .bar-blue   { background: #378ADD; }
+    .bar-purple { background: #7F77DD; }
+
+    /* Tags */
+    .card-tag {
+      font-size: 11px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 16px;
+      color: #666;
+    }
+    .tag-js { color: #bfa000; }
+    .tag-cpp { color: #7F77DD; }
+
+    /* Subtitles and Descriptions */
+    .card-sub {
+      font-style: italic;
+      color: #777;
+      margin: 0 0 12px 0;
+      font-size: 14px;
+    }
+
+    .project-card p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #555;
+      margin: 0 0 12px 0;
+    }
+
+    /* Lists */
+    .project-card ul {
+      margin: 0 0 20px 0;
+      padding-left: 35px;
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* Embed / iFrame Wrap */
+    .embed-wrap {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+      background: #f5f5f5;
+      overflow: hidden;
+    }
+    .embed-wrap iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: none;
+    }
+
+    /* No Demo Placeholder */
+    .no-demo {
+      width: 100%;
+      padding-bottom: 56.25%;
+      background: #f0f0f0;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .no-demo p {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      margin: 0;
+      color: #999;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    /* Links */
+    .play-link {
+      display: inline-block;
+      margin-top: auto; /* Pushes the link to the bottom of the card */
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: #185FA5;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .play-link:hover { 
+      text-decoration: underline; 
+    }
+  </style>
+</head>
+<body>
+
+<div class="cards-container">
+
+  <div class="project-card">
+    <div class="accent-bar bar-amber"></div>
+    <div class="embed-wrap">
+      <iframe src="https://editor.p5js.org/connor.kilmersetrakian/full/R3EWUusV2"
+        title="Plinko game" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <div class="card-tag tag-js">p5.js + p5.play</div>
+    <h2>Plinko</h2>
+    <p class="card-sub">physics betting game</p>
+    <p>Drop balls through a peg field and land in multiplier cups from 0.2× to 250×.</p>
+    <ul>
+      <li>Real gravity and bounce physics</li>
+      <li>14 cups, drop 1 or 10 at once</li>
+      <li>Live chip balance tracking</li>
+    </ul>
+    <a class="play-link" href="https://editor.p5js.org/connor.kilmersetrakian/full/R3EWUusV2" target="_blank">Open full screen</a>
+  </div>
+
+  <div class="project-card">
+    <div class="accent-bar bar-blue"></div>
+    <div class="embed-wrap">
+      <iframe src="https://editor.p5js.org/connor.kilmersetrakian/full/bTL0IcqMP"
+        title="Blackjack game" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <div class="card-tag tag-js">p5.js</div>
+    <h2>Blackjack</h2>
+    <p class="card-sub">card game with dealer AI</p>
+    <p>Full Blackjack with a 52-card deck, ace logic, and a dealer that hits until 17.</p>
+    <ul>
+      <li>Hit, Stay, and Push outcomes</li>
+      <li>Dealer hits until 17+</li>
+      <li>Bet validation and chip tracking</li>
+    </ul>
+    <a class="play-link" href="https://editor.p5js.org/connor.kilmersetrakian/full/bTL0IcqMP" target="_blank">Open full screen</a>
+  </div>
+
+  <div class="project-card">
+    <div class="accent-bar bar-purple"></div>
+    <div class="no-demo">
+      <p>Console app — no live demo</p>
+    </div>
+    <div class="card-tag tag-cpp">C++</div>
+    <h2>File Quiz</h2>
+    <p class="card-sub">fstream &amp; vectors</p>
+    <p>A console quiz on C++ file I/O. Answers log via ofstream and read back with ifstream.</p>
+    <ul>
+      <li>struct-based question bank</li>
+      <li>Vector loop over all questions</li>
+      <li>File write and read-back</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
